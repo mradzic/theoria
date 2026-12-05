@@ -30,19 +30,27 @@ import IndexingStrip from "../components/IndexingStrip.astro";
 		</section>
 
 		<section class="conference-materials" aria-labelledby="conference-materials-title">
-			<h2 id="conference-materials-title">
-				Skup povodom pedesetogodišnjice časopisa <em>Theoria</em>
-			</h2>
-			<div class="conference-materials-links">
-				<a class="issue-link" href={`${base}theoria-program-skupa-2026.pdf`}>
-					<span>Program skupa (PDF)</span>
-					<span class="arrow" aria-hidden="true">→</span>
-				</a>
-				<a class="issue-link" href={`${base}theoria-knjiga-rezimea-2026.pdf`}>
-					<span>Knjiga rezimea (PDF)</span>
-					<span class="arrow" aria-hidden="true">→</span>
-				</a>
+			<div>
+				<h2 id="conference-materials-title">
+					Skup povodom pedesetogodišnjice časopisa <em>Theoria</em>
+				</h2>
+				<div class="conference-materials-links">
+					<a class="issue-link" href={`${base}theoria-program-skupa-2026.pdf`}>
+						<span>Program skupa (PDF)</span>
+						<span class="arrow" aria-hidden="true">→</span>
+					</a>
+					<a class="issue-link" href={`${base}theoria-knjiga-rezimea-2026.pdf`}>
+						<span>Knjiga rezimea (PDF)</span>
+						<span class="arrow" aria-hidden="true">→</span>
+					</a>
+				</div>
 			</div>
+			<p class="conference-materials-notice">
+				Sa zadovoljstvom pozivamo filozofe i sve koje filozofija zanima
+				da prisustvuju skupu, koji će se održati u četvrtak, 24. decembra,
+				od 10 do 16 časova, na Filozofskom fakultetu u Beogradu, na
+				međuspratu I/II u starom delu zgrade. Ulaz je slobodan.
+			</p>
 		</section>
 
 		<section
@@ -190,6 +198,9 @@ letter-spacing: 0;
 	/* CONFERENCE CALL */
 
 	.conference-materials {
+		display: grid;
+		grid-template-columns: minmax(0, 1.7fr) minmax(250px, 0.7fr);
+		gap: clamp(50px, 8vw, 110px);
 		padding: 48px 0 52px;
 		border-bottom: 1px solid var(--rule);
 	}
@@ -207,6 +218,13 @@ letter-spacing: 0;
 		display: flex;
 		flex-wrap: wrap;
 		gap: 20px 36px;
+	}
+
+	.conference-materials-notice {
+		max-width: 330px;
+		margin: 0;
+		font-size: 1.1rem;
+		line-height: 1.55;
 	}
 
 	.conference-call {
@@ -372,6 +390,7 @@ letter-spacing: 0;
 			padding: 70px 0 68px;
 		}
 
+		.conference-materials,
 		.conference-call-body {
 			gap: 45px;
 		}
@@ -400,6 +419,11 @@ letter-spacing: 0;
 
 		.current {
 			padding-bottom: 72px;
+		}
+
+		.conference-materials {
+			grid-template-columns: 1fr;
+			gap: 32px;
 		}
 
 		.conference-call {
