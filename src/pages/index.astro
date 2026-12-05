@@ -29,6 +29,22 @@ import IndexingStrip from "../components/IndexingStrip.astro";
 			</p>
 		</section>
 
+		<section class="conference-materials" aria-labelledby="conference-materials-title">
+			<h2 id="conference-materials-title">
+				Skup povodom pedesetogodišnjice časopisa <em>Theoria</em>
+			</h2>
+			<div class="conference-materials-links">
+				<a class="issue-link" href={`${base}theoria-program-skupa-2026.pdf`}>
+					<span>Program skupa (PDF)</span>
+					<span class="arrow" aria-hidden="true">→</span>
+				</a>
+				<a class="issue-link" href={`${base}theoria-knjiga-rezimea-2026.pdf`}>
+					<span>Knjiga rezimea (PDF)</span>
+					<span class="arrow" aria-hidden="true">→</span>
+				</a>
+			</div>
+		</section>
+
 		<section
 			class="conference-call"
 			aria-labelledby="conference-call-title"
@@ -172,6 +188,26 @@ letter-spacing: 0;
 	}
 
 	/* CONFERENCE CALL */
+
+	.conference-materials {
+		padding: 48px 0 52px;
+		border-bottom: 1px solid var(--rule);
+	}
+
+	.conference-materials h2 {
+		max-width: 800px;
+		margin: 0 0 28px;
+		font-size: clamp(2rem, 3.5vw, 3.2rem);
+		font-weight: 400;
+		line-height: 1.1;
+		letter-spacing: -0.025em;
+	}
+
+	.conference-materials-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px 36px;
+	}
 
 	.conference-call {
 		padding: 30px 0 78px;
